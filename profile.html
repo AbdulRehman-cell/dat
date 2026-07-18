@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Profile — dat.</title>
+    <!-- Favicon: ❤️ -->
+    <link rel="icon" href="data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3ctext y='0.9em' font-size='90'%3e%F0%9F%92%9C%3c/text%3e%3c/svg%3e">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="site-logo">dat.<span class="accent-dot"></span></a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="browse.html" class="nav-link">Browse</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="profile.html" class="nav-link active" aria-current="page">Profile</a></li>
+          <li><a href="login.html" class="nav-link nav-cta">Login</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main>
+      <section class="profile-hero">
+        <div class="container profile-hero-content">
+          <div class="profile-avatar-wrap">
+            <img class="profile-avatar" src="https://picsum.photos/200/200?random=27" alt="Profile avatar: Olivia, smiling" />
+            <button class="btn small-btn edit-photo-btn" aria-label="Edit profile photo">
+              <svg width="20" height="20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#EB6F92"/><path d="M7.7 13.2h4.6c.49 0 .7-.18.82-.34.17-.23.17-.43.15-.64a8.1 8.1 0 0 0-.55-1.62c-.22-.44-.41-.73-.59-.94a.7.7 0 0 0-.5-.21c-.13 0-.3.09-.59.29-.58.36-1.13.67-1.7.88-.41.16-.66.24-.8.24a.68.68 0 0 1-.34-.1c-.18-.11-.36-.34-.64-.97-.18-.38-.3-.72-.38-.99-.08-.28-.12-.47-.13-.56a.7.7 0 0 1 .15-.55c.14-.16.33-.22.67-.22h4.6" stroke="#fff" stroke-width="1.2" stroke-linecap="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="profile-hero-text">
+            <h1 class="profile-name">Olivia Summers <span class="profile-age">28</span></h1>
+            <p class="profile-location"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none"><path d="M9 17s6-7.27 6-11A6 6 0 1 0 3 6c0 3.73 6 11 6 11z" stroke="#EB6F92" stroke-width="1.5" fill="none"/><circle cx="9" cy="6.25" r="2" fill="#EB6F92"/></svg> Boston, MA</p>
+            <p class="profile-headline">💡 Seeking meaningful conversations & laughing till it hurts! Looking for adventure, foodie finds, and cozy weekends in.</p>
+            <a href="#edit-profile" class="btn secondary-btn edit-profile-btn">Edit Profile</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="profile-details-section">
+        <div class="container profile-details">
+          <div class="profile-main">
+            <div class="profile-gallery">
+              <img src="https://picsum.photos/800/500?random=43" alt="Olivia hiking in Vermont" class="gallery-img" loading="lazy"/>
+              <img src="https://picsum.photos/800/500?random=45" alt="Olivia at art gallery" class="gallery-img" loading="lazy"/>
+              <img src="https://picsum.photos/800/500?random=47" alt="Olivia with friends at a café" class="gallery-img" loading="lazy"/>
+            </div>
+            <div class="profile-bio">
+              <h2>About Me</h2>
+              <p>
+                Writer ✍️ | INFJ | Lover of puns & film photography. On a quest for the city's best dumplings 🍜. I love hiking, indie music, museum nights, and learning new things. Let’s swap book recs or explore a quirky coffee shop together!
+              </p>
+              <dl class="profile-facts-list">
+                <div>
+                  <dt>Height</dt>
+                  <dd>5'6" / 167cm</dd>
+                </div>
+                <div>
+                  <dt>Interests</dt>
+                  <dd>Reading, Hiking, Live Music, Foodie, Art, Yoga</dd>
+                </div>
+                <div>
+                  <dt>Pets</dt>
+                  <dd>1 mischievous rescue cat 🐾 (“Mozzie”)</dd>
+                </div>
+                <div>
+                  <dt>Favorite movie</dt>
+                  <dd>Before Sunrise (1995)</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+          <aside class="profile-sidebar">
+            <div class="profile-info-card">
+              <h3>Quick Stats</h3>
+              <ul>
+                <li><span>Status:</span> Single</li>
+                <li><span>Looking for:</span> Relationship</li>
+                <li><span>Distance:</span> 3 miles away</li>
+                <li><span>Recently Active:</span> 16 min ago</li>
+              </ul>
+            </div>
+            <div class="profile-info-card">
+              <h3>Preferences</h3>
+              <ul>
+                <li><span>Interested in:</span> Men & Women</li>
+                <li><span>Age range:</span> 27–35</li>
+                <li><span>Max distance:</span> 10 miles</li>
+              </ul>
+            </div>
+            <a href="login.html" class="btn tertiary-btn logout-btn">Log Out</a>
+          </aside>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2024 <span class="brand">dat.</span> All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="profile.html" aria-current="page">Profile</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>

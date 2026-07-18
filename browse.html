@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>dat. — Browse Profiles</title>
+    <!-- Favicon: ❤️ -->
+    <link rel="icon" href="data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3e%3ctext y='0.9em' font-size='90'%3e%F0%9F%92%9C%3c/text%3e%3c/svg%3e">
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="site-logo">dat.<span class="accent-dot"></span></a>
+        <ul class="nav-links">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="browse.html" class="nav-link active" aria-current="page">Browse</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="profile.html" class="nav-link">Profile</a></li>
+          <li><a href="login.html" class="nav-link nav-cta">Login</a></li>
+        </ul>
+      </div>
+    </nav>
+    <main>
+      <section class="hero browse-hero">
+        <div class="container hero-content">
+          <div class="hero-text">
+            <h1>Browse Singles Near You</h1>
+            <p>Discover vibrant, authentic profiles and spark meaningful connections.<br>Use filters to find someone who truly matches your vibe.</p>
+          </div>
+        </div>
+      </section>
+      
+      <section class="filters-section">
+        <div class="container">
+          <form class="browse-filters" autocomplete="off">
+            <div>
+              <label for="age">Age</label>
+              <select id="age" name="age">
+                <option value="">Any</option>
+                <option value="18-24">18-24</option>
+                <option value="25-34">25-34</option>
+                <option value="35-44">35-44</option>
+                <option value="45+">45+</option>
+              </select>
+            </div>
+            <div>
+              <label for="gender">Gender</label>
+              <select id="gender" name="gender">
+                <option value="">Any</option>
+                <option value="woman">Woman</option>
+                <option value="man">Man</option>
+                <option value="nonbinary">Non-binary</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div>
+              <label for="distance">Distance</label>
+              <select id="distance" name="distance">
+                <option value="">Any</option>
+                <option value="5">Within 5 km</option>
+                <option value="15">Within 15 km</option>
+                <option value="25">Within 25 km</option>
+                <option value="100">100+ km</option>
+              </select>
+            </div>
+            <div>
+              <label for="interest">Interest</label>
+              <select id="interest" name="interest">
+                <option value="">All</option>
+                <option value="outdoors">Outdoors</option>
+                <option value="music">Music</option>
+                <option value="arts">Arts</option>
+                <option value="food">Food</option>
+                <option value="tech">Tech</option>
+                <option value="travel">Travel</option>
+              </select>
+            </div>
+            <button type="submit" class="btn primary-btn">Apply</button>
+          </form>
+        </div>
+      </section>
+      
+      <section class="profiles-section">
+        <div class="container profiles-grid">
+          <!-- Profile Card 1 -->
+          <article class="profile-card">
+            <div class="profile-img">
+              <img src="https://picsum.photos/800/500?random=1" alt="Profile: Lara, smiling with coffee" loading="lazy">
+            </div>
+            <div class="profile-info">
+              <h2>Lara, <span aria-label="Age">27</span></h2>
+              <p class="profile-meta">
+                <span class="profile-gender" title="Woman">♀️</span>
+                <span>Boulder, CO &middot; 3km</span>
+              </p>
+              <p class="profile-bio">Dog mom, UX designer, and sunrise hiker. Let’s grab a cortado before a morning on the trails?</p>
+              <ul class="profile-tags">
+                <li>Outdoors</li>
+                <li>Coffee</li>
+                <li>Design</li>
+              </ul>
+              <div class="profile-actions">
+                <button aria-label="Like" class="btn action-like">❤️</button>
+                <button aria-label="Message" class="btn action-message">💬</button>
+              </div>
+            </div>
+          </article>
+          <!-- Profile Card 2 -->
+          <article class="profile-card">
+            <div class="profile-img">
+              <img src="https://picsum.photos/800/500?random=2" alt="Profile: Jamie playing guitar" loading="lazy">
+            </div>
+            <div class="profile-info">
+              <h2>Jamie, <span aria-label="Age">32</span></h2>
+              <p class="profile-meta">
+                <span class="profile-gender" title="Man">♂️</span>
+                <span>Seattle, WA &middot; 7km</span>
+              </p>
+              <p class="profile-bio">Musician, foodie, proud plant-dad. Let’s swap playlists and hit a secret ramen spot?</p>
+              <ul class="profile-tags">
+                <li>Music</li>
+                <li>Food</li>
+                <li>Plants</li>
+              </ul>
+              <div class="profile-actions">
+                <button aria-label="Like" class="btn action-like">❤️</button>
+                <button aria-label="Message" class="btn action-message">💬</button>
+              </div>
+            </div>
+          </article>
+          <!-- Profile Card 3 -->
+          <article class="profile-card">
+            <div class="profile-img">
+              <img src="https://picsum.photos/800/500?random=3" alt="Profile: Riley smiling at art gallery" loading="lazy">
+            </div>
+            <div class="profile-info">
+              <h2>Riley, <span aria-label="Age">24</span></h2>
+              <p class="profile-meta">
+                <span class="profile-gender" title="Non-Binary">⚧️</span>
+                <span>Toronto, ON &middot; 2km</span>
+              </p>
+              <p class="profile-bio">Curator & museum lover. Down for jazz, indie films, or just people-watching in the city park?</p>
+              <ul class="profile-tags">
+                <li>Arts</li>
+                <li>Film</li>
+                <li>Jazz</li>
+              </ul>
+              <div class="profile-actions">
+                <button aria-label="Like" class="btn action-like">❤️</button>
+                <button aria-label="Message" class="btn action-message">💬</button>
+              </div>
+            </div>
+          </article>
+          <!-- Profile Card 4 -->
+          <article class="profile-card">
+            <div class="profile-img">
+              <img src="https://picsum.photos/800/500?random=4" alt="Profile: Sam hiking with dog" loading="lazy">
+            </div>
+            <div class="profile-info">
+              <h2>Sam, <span aria-label="Age">29</span></h2>
+              <p class="profile-meta">
+                <span class="profile-gender" title="Woman">♀️</span>
+                <span>Portland, OR &middot; 9km</span>
+              </p>
+              <p class="profile-bio">Marketing nerd & trail runner rediscovering the best food carts. Swipe if you love spontaneous road trips!</p>
+              <ul class="profile-tags">
+                <li>Travel</li>
+                <li>Food</li>
+                <li>Running</li>
+              </ul>
+              <div class="profile-actions">
+                <button aria-label="Like" class="btn action-like">❤️</button>
+                <button aria-label="Message" class="btn action-message">💬</button>
+              </div>
+            </div>
+          </article>
+          <!-- Profile Card 5 -->
+          <article class="profile-card">
+            <div class="profile-img">
+              <img src="https://picsum.photos/800/500?random=5" alt="Profile: Alex at tech conf" loading="lazy">
+            </div>
+            <div class="profile-info">
+              <h2>Alex, <span aria-label="Age">35</span></h2>
+              <p class="profile-meta">
+                <span class="profile-gender" title="Man">♂️</span>
+                <span>Austin, TX &middot; 11km</span>
+              </p>
+              <p class="profile-bio">Engineer, night owl, VR gamer. I’ll challenge you to Mario Kart and debate best sci-fi series.</p>
+              <ul class="profile-tags">
+                <li>Tech</li>
+                <li>Gaming</li>
+                <li>Sci-Fi</li>
+              </ul>
+              <div class="profile-actions">
+                <button aria-label="Like" class="btn action-like">❤️</button>
+                <button aria-label="Message" class="btn action-message">💬</button>
+              </div>
+            </div>
+          </article>
+          <!-- Profile Card 6 -->
+          <article class="profile-card">
+            <div class="profile-img">
+              <img src="https://picsum.photos/800/500?random=6" alt="Profile: Priya at a farmer's market" loading="lazy">
+            </div>
+            <div class="profile-info">
+              <h2>Priya, <span aria-label="Age">31</span></h2>
+              <p class="profile-meta">
+                <span class="profile-gender" title="Woman">♀️</span>
+                <span>San Francisco, CA &middot; 6km</span>
+              </p>
+              <p class="profile-bio">Vegan chef, cat lover, and aspiring novelist. Let’s cook, discover new jazz bars, or trade short stories!</p>
+              <ul class="profile-tags">
+                <li>Food</li>
+                <li>Writing</li>
+                <li>Jazz</li>
+              </ul>
+              <div class="profile-actions">
+                <button aria-label="Like" class="btn action-like">❤️</button>
+                <button aria-label="Message" class="btn action-message">💬</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-content">
+        <p>&copy; 2024 <span class="brand">dat.</span> All rights reserved.</p>
+        <ul class="footer-links">
+          <li><a href="about.html">About</a></li>
+          <li><a href="browse.html">Browse</a></li>
+          <li><a href="profile.html">Profile</a></li>
+          <li><a href="login.html">Login</a></li>
+        </ul>
+      </div>
+    </footer>
+  </body>
+</html>
